@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic-local",
+  "cases": [
+    {
+      "case_id": "CASE-001",
+      "component": "document-upload",
+      "baseline": {
+        "size_bytes": 6000,
+        "max_size_bytes": 4000,
+        "extension_allowed": true,
+        "content_type_matches": true,
+        "observed_acceptance": true,
+        "content_inspected": false,
+        "quarantine_required": true,
+        "quarantine_enforced": false,
+        "isolated_storage": false,
+        "download_authorization": true
+      },
+      "retest": {
+        "size_bytes": 6000,
+        "max_size_bytes": 4000,
+        "extension_allowed": true,
+        "content_type_matches": true,
+        "observed_acceptance": false,
+        "content_inspected": true,
+        "quarantine_required": true,
+        "quarantine_enforced": true,
+        "isolated_storage": true,
+        "download_authorization": true
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "component": "avatar-upload",
+      "baseline": {
+        "size_bytes": 6000,
+        "max_size_bytes": 4000,
+        "extension_allowed": true,
+        "content_type_matches": true,
+        "observed_acceptance": true,
+        "content_inspected": false,
+        "quarantine_required": true,
+        "quarantine_enforced": false,
+        "isolated_storage": false,
+        "download_authorization": true
+      },
+      "retest": {
+        "size_bytes": 6000,
+        "max_size_bytes": 4000,
+        "extension_allowed": true,
+        "content_type_matches": true,
+        "observed_acceptance": false,
+        "content_inspected": true,
+        "quarantine_required": true,
+        "quarantine_enforced": true,
+        "isolated_storage": false,
+        "download_authorization": true
+      }
+    },
+    {
+      "case_id": "CASE-003",
+      "component": "attachment-upload",
+      "baseline": {
+        "size_bytes": 6000,
+        "max_size_bytes": 4000,
+        "extension_allowed": true,
+        "content_type_matches": true,
+        "observed_acceptance": false,
+        "content_inspected": true,
+        "quarantine_required": true,
+        "quarantine_enforced": true,
+        "isolated_storage": true,
+        "download_authorization": true
+      },
+      "retest": {
+        "size_bytes": 6000,
+        "max_size_bytes": 4000,
+        "extension_allowed": true,
+        "content_type_matches": true,
+        "observed_acceptance": false,
+        "content_inspected": true,
+        "quarantine_required": true,
+        "quarantine_enforced": true,
+        "isolated_storage": true,
+        "download_authorization": false
+      }
+    },
+    {
+      "case_id": "CASE-004",
+      "component": "document-upload",
+      "baseline": {
+        "size_bytes": 6000,
+        "max_size_bytes": 4000,
+        "extension_allowed": true,
+        "content_type_matches": true,
+        "observed_acceptance": true,
+        "content_inspected": false,
+        "quarantine_required": true,
+        "quarantine_enforced": false,
+        "isolated_storage": false,
+        "download_authorization": true
+      },
+      "retest": null
+    }
+  ]
+}
